@@ -1,0 +1,16 @@
+{
+  "name": "algomaster-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "scrape": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
